@@ -7,6 +7,7 @@
   --muted: #191b1d;
   --muted-foreground: #181a1d;
   --border: #131414;
+  --spacing: 4px;
 }
 
 /* CSS Variables for Dark Mode */
